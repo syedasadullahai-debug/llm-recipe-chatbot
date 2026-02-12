@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b141a;
+}
+
+.app {
+    max-width: 420px;
+    height: 100vh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    background: #efeae2;
+}
+
+.top-bar {
+    background: #075e54;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.profile {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.chat-box {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.message {
+    max-width: 75%;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    position: relative;
+}
+
+.user {
+    align-self: flex-end;
+    background: #dcf8c6;
+}
+
+.bot {
+    align-self: flex-start;
+    background: white;
+}
+
+.time {
+    font-size: 10px;
+    color: gray;
+    text-align: right;
+    margin-top: 4px;
+}
+
+.tick {
+    font-size: 10px;
+    color: #4fc3f7;
+    margin-left: 5px;
+}
+
+.typing {
+    font-style: italic;
+    color: gray;
+}
+
+.input-bar {
+    display: flex;
+    padding: 10px;
+    background: #f0f0f0;
+}
+
+.input-bar input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+.input-bar button {
+    margin-left: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: #075e54;
+    color: white;
+    border-radius: 20px;
+}
